@@ -5,7 +5,7 @@ export default function Logo() {
     <Link
       href="/"
       className="inline-flex shrink-0 items-center gap-2.5"
-      aria-label="FlowPilot AI"
+      aria-label="RelayOps AI"
     >
       <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-emerald-500 text-white shadow-sm shadow-indigo-500/30">
         <svg
@@ -32,7 +32,7 @@ export default function Logo() {
         </svg>
       </span>
       <span className="font-nacelle text-base font-semibold tracking-tight text-gray-100">
-        FlowPilot{" "}
+        RelayOps{" "}
         <span className="bg-gradient-to-r from-indigo-400 to-emerald-400 bg-clip-text text-transparent">
           AI
         </span>

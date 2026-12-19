@@ -27,7 +27,7 @@ export default function Footer() {
               IT operations.
             </p>
             <p className="mt-4 text-xs text-gray-500">
-              © {new Date().getFullYear()} FlowPilot AI, Inc. All rights
+              © {new Date().getFullYear()} RelayOps AI, Inc. All rights
               reserved.
             </p>
           </div>
@@ -88,7 +88,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <span className="text-indigo-200/50">hello@flowpilot.ai</span>
+                <span className="text-indigo-200/50">hello@relayops.ai</span>
               </li>
             </ul>
           </div>

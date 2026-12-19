@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Sign Up | FlowPilot AI",
-  description: "Create your FlowPilot AI workspace.",
+  title: "Sign Up | RelayOps AI",
+  description: "Create your RelayOps AI workspace.",
 };
 
 import Link from "next/link";

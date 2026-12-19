@@ -39,7 +39,7 @@ const nacelle = localFont({
 });
 
 export const metadata = {
-  title: "FlowPilot AI | Autonomous Agents for B2B Sales & IT Ops",
+  title: "RelayOps AI | Autonomous Agents for B2B Sales & IT Ops",
   description:
     "Deploy autonomous AI agents that automate B2B sales outreach, resolve IT tickets, and enforce approval guardrails for startup founders and ops teams.",
 };

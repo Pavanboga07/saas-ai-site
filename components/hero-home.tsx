@@ -27,7 +27,7 @@ export default function HeroHome() {
                 data-aos="fade-up"
                 data-aos-delay={150}
               >
-                FlowPilot AI orchestrates multi-step agents that research
+                RelayOps AI orchestrates multi-step agents that research
                 accounts, send hyper-personalized B2B outreach, resolve IT
                 tickets, and escalate only high-signal decisions to your team.
               </p>

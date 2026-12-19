@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Reset Password | FlowPilot AI",
-  description: "Reset your FlowPilot AI account password.",
+  title: "Reset Password | RelayOps AI",
+  description: "Reset your RelayOps AI account password.",
 };
 
 import Link from "next/link";

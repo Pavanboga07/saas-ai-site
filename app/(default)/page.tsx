@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "FlowPilot AI | Autonomous Agents for B2B Sales & IT Ops",
+  title: "RelayOps AI | Autonomous Agents for B2B Sales & IT Ops",
   description:
     "Autonomous AI agents that automate B2B sales outreach and IT operations workflows with human-in-the-loop guardrails.",
 };

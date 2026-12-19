@@ -47,7 +47,7 @@ export default function Workflows() {
             </h2>
             <p className="text-lg text-indigo-200/70">
               Connect your CRM, team chat, issue tracker, and identity provider
-              once. FlowPilot agents execute repeatable work with deterministic
+              once. RelayOps agents execute repeatable work with deterministic
               guardrails.
             </p>
           </div>

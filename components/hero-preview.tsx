@@ -28,7 +28,7 @@ export default function HeroPreview() {
             <span className="h-2.5 w-2.5 rounded-full bg-gray-700" />
           </div>
           <span className="font-mono text-[11px] text-indigo-200/70">
-            FlowPilot Orchestrator · Live Sandbox
+            RelayOps Orchestrator · Live Sandbox
           </span>
           <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-medium text-emerald-300">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
@@ -41,7 +41,7 @@ export default function HeroPreview() {
           width={1408}
           height={768}
           priority
-          alt="FlowPilot AI autonomous agent orchestration architecture"
+          alt="RelayOps AI autonomous agent orchestration architecture"
           className="w-full object-cover"
         />
 

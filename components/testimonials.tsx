@@ -24,14 +24,14 @@ const TESTIMONIALS = [
     name: "Neha Kulkarni",
     company: "Founder, MetricGrid",
     content:
-      "FlowPilot replaced two outbound research tools in our first week. Our reps wake up to verified accounts and drafted sequences ready for one-click approval.",
+      "RelayOps replaced two outbound research tools in our first week. Our reps wake up to verified accounts and drafted sequences ready for one-click approval.",
     categories: [1, 2, 4],
   },
   {
     img: TestimonialImg02,
-    brand: "RelayStack",
+    brand: "MetricStack",
     name: "Daniel Cho",
-    company: "VP IT, RelayStack",
+    company: "VP IT, MetricStack",
     content:
       "Over 70% of our internal access requests and device provisioning tickets close automatically now — with full audit trails our security team actually loves.",
     categories: [1, 3],
@@ -51,7 +51,7 @@ const TESTIMONIALS = [
     name: "Arjun Rao",
     company: "CTO, LedgerFlow",
     content:
-      "We wanted AI automation with strict RBAC and zero mystery actions. FlowPilot's chat approval gates gave engineering full confidence to deploy it company-wide.",
+      "We wanted AI automation with strict RBAC and zero mystery actions. RelayOps's chat approval gates gave engineering full confidence to deploy it company-wide.",
     categories: [1, 3, 4],
   },
   {
@@ -69,7 +69,7 @@ const TESTIMONIALS = [
     name: "Tomasz Nowak",
     company: "Growth Lead, VectorOps",
     content:
-      "Our cold outreach reply rate jumped from 1.9% to 6.4% because FlowPilot agents read actual product release notes before writing a single line.",
+      "Our cold outreach reply rate jumped from 1.9% to 6.4% because RelayOps agents read actual product release notes before writing a single line.",
     categories: [1, 2],
   },
 ];
@@ -88,7 +88,7 @@ export default function Testimonials() {
             </h2>
             <p className="text-lg text-indigo-200/70">
               See how startup founders, RevOps leaders, and IT teams reclaim
-              hours every day with FlowPilot AI.
+              hours every day with RelayOps AI.
             </p>
           </div>
 

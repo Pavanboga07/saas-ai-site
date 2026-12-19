@@ -94,7 +94,7 @@ export default function Features() {
               src={FeaturesImage}
               width={1104}
               height={384}
-              alt="FlowPilot AI operations control plane preview"
+              alt="RelayOps AI operations control plane preview"
             />
           </div>
 

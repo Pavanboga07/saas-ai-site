@@ -1,6 +1,6 @@
-# FlowPilot AI
+# RelayOps AI
 
-B2B SaaS landing page for **FlowPilot AI** — autonomous AI agents that automate B2B sales outreach and IT operations workflows.
+B2B SaaS landing page for **RelayOps AI** — autonomous AI agents that automate B2B sales outreach and IT operations workflows.
 
 ## Features
 
